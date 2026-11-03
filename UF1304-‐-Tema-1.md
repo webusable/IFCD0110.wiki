@@ -7,7 +7,7 @@
 
 ---
 
-## 📑 Sumario
+## Sumario
 
 - [1. Introducción a los formularios web](#1-introducción-a-los-formularios-web)
 - [2. Características de los formularios](#2-características-de-los-formularios)
