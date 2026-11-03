@@ -43,7 +43,10 @@ Cada control aporta un par **nombre = valor**. El atributo `name` es la clave qu
  
 Al pulsar el botón de envío, el navegador empaqueta los pares `name=value` y los manda a la URL indicada en `action`, con el método indicado en `method`.
  
-![Ciclo de vida de un formulario: navegador, servidor y base de datos](img/cliente-servidor.svg)
+
+<img width="664" height="371" alt="image" src="https://github.com/user-attachments/assets/e6c61ee1-c039-41d8-af1e-7bdfcea35d15" />
+
+
  
 | Método | Dónde viajan los datos | Cuándo usarlo |
 |---|---|---|
@@ -78,7 +81,8 @@ Un formulario se compone de tres piezas básicas:
 1. Un contenedor `<form>` que agrupa todo.
 2. Pares **etiqueta + control** (`<label>` y `<input>`, `<select>`, `<textarea>`...).
 3. Un botón para enviar (`<button type="submit">`).
-![Anatomía de un formulario HTML](img/anatomia-formulario.svg)
+
+<img width="774" height="225" alt="Ciclo de vida de un formulario: petición del usuario, procesado y página de confirmación o error" src="https://github.com/user-attachments/assets/8a7ad61b-6d1a-407f-9194-2f311165874a" />
  
 | Elemento | Función |
 |---|---|
@@ -593,8 +597,4 @@ Fuentes en español, comprobadas en noviembre de 2026. Se priorizan las que son 
  
 18. W3C WAI. *Forms Tutorial*. <https://www.w3.org/WAI/tutorials/forms/>
 19. W3C WAI. *Developer Modules, Module 5: Forms*. <https://www.w3.org/WAI/curricula/developer-modules/forms>
-### 6.6. Imágenes
- 
-- `img/cliente-servidor.svg` y `img/anatomia-formulario.svg`: ilustraciones originales creadas para esta wiki, sin restricciones de licencia.
- 
-Claude ha terminado la respuesta
+
